@@ -10,6 +10,11 @@
     "eslint-config-google": "^0.14.0",
     "eslint-plugin-jsdoc": "^62.8.0"
   },
+  "overrides": {
+    "castv2": {
+      "protobufjs": "7.6.6"
+    }
+  },
   "scripts": {
     "lint": "result=0; for i in base backends/*; do (cd $i && npm run lint) || result=$?; done; exit $result",
     "lint-fix": "for i in base backends/*; do (cd $i && npm run lint -- --fix); done",
